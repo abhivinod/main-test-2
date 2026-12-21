@@ -1,0 +1,26 @@
+:root{--bg1:#081226;--bg2:#1b0f36;--a:#22d3ee;--b:#a855f7}
+[data-theme=sunset]{--bg1:#240c18;--bg2:#3d1607;--a:#fb7185;--b:#f59e0b}
+[data-theme=cyber]{--bg1:#071a14;--bg2:#1d0a26;--a:#a3e635;--b:#f43f5e}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;font-family:system-ui,sans-serif;color:#f8fafc;background:linear-gradient(135deg,var(--bg1),var(--bg2));overflow:hidden;transition:background .5s}
+canvas{position:fixed;inset:0;z-index:0}
+.card{position:relative;z-index:1;width:min(540px,92vw);padding:1.5rem;border-radius:20px;background:rgba(15,23,42,.68);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.18);text-align:center}
+header{display:flex;justify-content:space-between;align-items:center}
+h1{margin:0;font-size:1.5rem}
+.pill{font-size:.8rem;padding:.25rem .7rem;border-radius:99px;border:1px solid var(--a);color:var(--a)}
+.stage{height:150px;display:grid;place-items:center}
+.orb{width:96px;height:96px;background:linear-gradient(135deg,var(--a),var(--b));box-shadow:0 0 36px var(--a);transition:all .45s ease;animation:float 3.5s ease-in-out infinite}
+.s0{border-radius:50%}.s1{border-radius:18px;transform:rotate(20deg)}.s2{border-radius:10px;transform:rotate(45deg) scale(.85)}
+.s3{border-radius:50%;background:none;border:16px solid var(--a)}
+.pulse{animation:pop .4s ease}
+@keyframes float{50%{translate:0 -10px}}
+@keyframes pop{50%{scale:1.25}}
+.meter{height:10px;background:rgba(255,255,255,.15);border-radius:99px;overflow:hidden;margin:.75rem 0}
+#bar{height:100%;width:0%;background:linear-gradient(90deg,var(--a),var(--b));transition:width .3s}
+.label{margin:0 0 1rem;font-size:.9rem;color:#cbd5e1}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.65rem}
+.btn{position:relative;overflow:hidden;padding:.75rem;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.1);color:#fff;font-weight:600;cursor:pointer;transition:transform .15s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(34,211,238,.35)}
+.btn.primary{background:linear-gradient(135deg,var(--a),var(--b));color:#091020;border:0}
+.btn.active{border-color:var(--a);box-shadow:0 0 14px var(--a)}
+.btn.danger:hover{border-color:#fb7185}

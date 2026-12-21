@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" data-theme="aurora">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PulseLab</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <canvas id="fx"></canvas>
+  <main class="card">
+    <header>
+      <h1>PulseLab</h1>
+      <span id="status" class="pill">Theme: Aurora</span>
+    </header>
+    <div class="stage"><div id="orb" class="orb s0"></div></div>
+    <div class="meter"><div id="bar"></div></div>
+    <p class="label">Energy: <strong id="pct">0%</strong> | Actions: <strong id="count">0</strong></p>
+    <div class="grid">
+      <button data-act="burst" class="btn primary">Confetti Burst</button>
+      <button data-act="wave" class="btn">Shockwave</button>
+      <button data-act="warp" class="btn">Warp Speed</button>
+      <button data-act="morph" class="btn">Morph Orb</button>
+      <button data-act="theme" class="btn">Switch Theme</button>
+      <button data-act="reset" class="btn danger">Reset</button>
+    </div>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
