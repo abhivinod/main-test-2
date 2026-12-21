@@ -1,0 +1,10 @@
+{
+  "name": "pulselab",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "lint": "node --check server.js && node --check public/app.js",
+    "test": "node --test tests/server.test.js"
+  }
+}
