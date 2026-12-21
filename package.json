@@ -1,0 +1,12 @@
+{
+  "name": "tasktracker-app",
+  "version": "1.0.0",
+  "description": "Simple responsive task tracker web page with animations",
+  "main": "app.js",
+  "scripts": {
+    "test": "node --test test.js"
+  },
+  "keywords": ["tasks", "animations", "responsive"],
+  "author": "",
+  "license": "MIT"
+}
