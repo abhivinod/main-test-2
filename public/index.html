@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cyber">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PulsePlay — Interactive SPA</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <div class="orbs" aria-hidden="true"><i class="o1"></i><i class="o2"></i></div>
+  <main class="wrap">
+    <section class="panel">
+      <span class="pill">AG-1001 · Dynamic SPA</span>
+      <h1>PulsePlay <span class="grad">Visual Lab</span></h1>
+      <p>Click animated controls or tap anywhere to trigger bursts, shockwaves, theme shifts, and physics.</p>
+      <div class="stats">
+        <div><small>Bursts</small><b id="n-bursts">0</b></div>
+        <div><small>Mode</small><b id="n-mode">float</b></div>
+        <div><small>Theme</small><b id="n-theme">cyber</b></div>
+      </div>
+      <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="bar"><span id="fill"></span></div>
+    </section>
+    <section class="panel grid" aria-label="Interactive buttons">
+      <button class="btn a" data-act="burst">Particle Burst <kbd>B</kbd></button>
+      <button class="btn b" data-act="wave">Shockwave <kbd>S</kbd></button>
+      <button class="btn c" data-act="theme">Cycle Theme <kbd>T</kbd></button>
+      <button class="btn d" data-act="mode">Switch Physics <kbd>P</kbd></button>
+      <button class="btn a" data-act="charge">Charge +25% <kbd>C</kbd></button>
+      <button class="btn b" data-act="card">Spawn Card <kbd>K</kbd></button>
+      <button class="btn c" data-act="pulse">Pulse Screen <kbd>M</kbd></button>
+      <button class="btn d" data-act="clear">Clear <kbd>R</kbd></button>
+    </section>
+    <section id="cards" class="cards" aria-live="polite"></section>
+  </main>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
