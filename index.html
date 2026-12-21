@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskTracker Pro</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div class="brand">
+        <span class="logo-icon">⚡</span>
+        <h1>TaskTracker Pro</h1>
+      </div>
+      <button id="theme-toggle-btn" class="btn btn-secondary" aria-label="Toggle Theme">🌙 Mode</button>
+    </header>
+
+    <section class="stats-grid">
+      <div class="stat-box"><span class="stat-num" id="count-all">0</span><span>Total</span></div>
+      <div class="stat-box"><span class="stat-num" id="count-active">0</span><span>Active</span></div>
+      <div class="stat-box"><span class="stat-num" id="count-completed">0</span><span>Done</span></div>
+    </section>
+
+    <form id="task-form" class="task-form">
+      <input id="task-input" type="text" placeholder="Enter a new task..." required />
+      <select id="priority-select" aria-label="Priority">
+        <option value="low">Low</option>
+        <option value="medium" selected>Medium</option>
+        <option value="high">High</option>
+      </select>
+      <button type="submit" id="add-task-btn" class="btn btn-primary">+ Add Task</button>
+    </form>
+
+    <section class="controls">
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="active">Active</button>
+        <button class="filter-btn" data-filter="completed">Completed</button>
+      </div>
+      <button id="clear-completed-btn" class="btn btn-danger">Clear Completed</button>
+    </section>
+
+    <ul id="task-list" class="task-list"></ul>
+    <div id="empty-state" class="empty-state hidden">No tasks to display! Add one above. ✨</div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
