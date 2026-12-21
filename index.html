@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Dynamic Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0;
+        }
+        .button {
+            padding: 10px 20px;
+            font-size: 16px;
+            color: white;
+            background-color: #007bff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        .button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <div id="app">
+        <h1>Welcome to My Website</h1>
+        <button class="button" onclick="changeColor()">Change Color</button>
+        <button class="button" onclick="changeSize()">Change Size</button>
+    </div>
+    <script>
+        function changeColor() {
+            const button = document.querySelector('.button');
+            button.style.backgroundColor = button.style.backgroundColor === '#0056b3' ? '#007bff' : '#0056b3';
+        }
+        function changeSize() {
+            const button = document.querySelector('.button');
+            button.style.transform = button.style.transform === 'scale(1.2)' ? 'scale(1)' : 'scale(1.2)';
+        }
+    </script>
+</body>
+</html>
